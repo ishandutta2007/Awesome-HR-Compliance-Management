@@ -70,73 +70,73 @@ The global **HR Compliance Management Software** market is estimated at **$7.29 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   GPL-3.0 open-source document management and OCR archiving suite automating statutory record-retention schedules, tax form indexing, and audit-ready employee personnel files.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   BSL-1.1 modern, SSO-authenticated team knowledge base and living employee handbook wiki with version history, granular collection permissions, and Slack search.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Apache-2.0 centralized SSO/OIDC authentication, phishing-resistant MFA, and session audit logging across all internal HR and compliance applications.
 
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   AGPL-3.0 self-hosted, encrypted file sharing and collaboration platform (Virtru alternative) for sharing confidential payroll registers and HR audit files.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   AGPL-3.0 open-source document signing and fillable form platform allowing HR teams to distribute handbook policies, tax forms, and compliance acknowledgments for legally binding e-signatures.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   MIT-licensed self-hosted documentation platform organizing employee handbooks, code of conduct rules, and labor-law SOPs into intuitive Books, Chapters, and Pages with audit logs.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   AGPL-3.0 open-source DocuSign alternative providing reusable HR policy templates, multi-approver signing workflows, webhook archiving, and tamper-evident audit certificates.
 
-- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   MIT-licensed open-source context-aware PII detection and anonymization engine protecting employee SSNs, Aadhaar/PAN numbers, bank accounts, and medical records across HR logs and DSAR workflows.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source HR and payroll suite featuring built-in onboarding/separation compliance checklists, leave/expense policy rules, tax slabs, and immutable document version audit logs.
 
-- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** [![GitHub Stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
+- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** [![GitHub_Stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
   AGPL-3.0 zero-knowledge, end-to-end encrypted collaborative workspace for drafting sensitive HR investigations, payroll registers, and compliance audits.
 
-- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub_Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
   GPL-3.0 industry-standard open-source Learning Management System (LMS) used by HR teams to host mandatory anti-harassment, workplace safety, and privacy compliance courses with completion certificates.
 
-- **[OpenFGA (`openfga/openfga`)](https://github.com/openfga/openfga)** [![GitHub Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA (`openfga/openfga`)](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF Apache-2.0 fine-grained relationship-based access control engine enforcing strict least-privilege separation between HR, Payroll, Legal, and IT administrators.
 
-- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   AGPL-3.0 confidential HR case management handling employee relations investigations, accommodation requests, and DSAR tickets with strict role isolation.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   AGPL-3.0 one-stop open-source GRC and compliance management platform tracking GDPR, ISO 27001, SOC 2, HIPAA, and organizational HR/IT security policies, risks, and audits.
 
-- **[Holidays (`vacanza/holidays`)](https://github.com/vacanza/holidays)** [![GitHub Stars](https://img.shields.io/github/stars/vacanza/holidays?style=social&color=white)](https://github.com/vacanza/holidays/stargazers)  
+- **[Holidays (`vacanza/holidays`)](https://github.com/vacanza/holidays)** [![GitHub_Stars](https://img.shields.io/github/stars/vacanza/holidays?style=social&color=white)](https://github.com/vacanza/holidays/stargazers)  
   MIT-licensed Python library generating accurate public, statutory, and regional holiday calendars across 200+ countries and states for overtime and leave compliance.
 
-- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub Stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
+- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub_Stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
   Apache-2.0 policy generator and compliance automation toolkit by StrongDM transforming Markdown policies and YAML procedures into auditor-ready SOC 2 and ISO 27001 handbooks.
 
-- **[Horilla (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-3.0 open-source HRMS covering onboarding, attendance, leave policies, payroll compliance, and employee document tracking.
 
-- **[GlobaLeaks (`globaleaks/globaleaks-whistleblowing-software`)](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub Stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
+- **[GlobaLeaks (`globaleaks/globaleaks-whistleblowing-software`)](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub_Stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
   AGPL-3.0 open-source whistleblowing and anonymous workplace ethics reporting platform (NAVEX EthicsPoint alternative) compliant with the EU Whistleblower Directive and ISO 37002.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   MIT-licensed open-source legal expert system and guided-interview platform (SixFifty alternative) generating localized employee handbooks, offer letters, NDAs, and compliance notices in PDF/DOCX.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   AGPL-3.0 rules-as-code legislative calculation engine modeling national income taxes, statutory leave entitlements, minimum wage rules, and social security laws as testable Python packages.
 
-- **[GovReady-Q (`GovReady/govready-q`)](https://github.com/GovReady/govready-q)** [![GitHub Stars](https://img.shields.io/github/stars/GovReady/govready-q?style=social&color=white)](https://github.com/GovReady/govready-q/stargazers)  
+- **[GovReady-Q (`GovReady/govready-q`)](https://github.com/GovReady/govready-q)** [![GitHub_Stars](https://img.shields.io/github/stars/GovReady/govready-q?style=social&color=white)](https://github.com/GovReady/govready-q/stargazers)  
   AGPL-3.0 OSCAL-native compliance automation platform managing organizational policies, system security plans, and audit assessments.
 
-- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   MIT-licensed API-first framework for regulation-driven payroll and HR compliance—organizing country- and state-level statutory tax and labor rules into versioned, auditable rule layers.
 
-- **[Eramba (`eramba/eramba`)](https://github.com/eramba/eramba)** [![GitHub Stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers)  
+- **[Eramba (`eramba/eramba`)](https://github.com/eramba/eramba)** [![GitHub_Stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers)  
   Open-source Governance, Risk, and Compliance (GRC) enterprise platform featuring a Policy Management portal, scheduled review workflows, employee awareness campaigns, and compliance audits.
 
 ## ⭐ Star History
